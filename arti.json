@@ -1,0 +1,15 @@
+{
+  "name": "saaksin/simplebaselib4pascal",
+  "license": "MIT",
+  "compiler": "3.2.4",
+  "units": [
+    "src/Alphabets",
+    "src/Bases",
+    "src/Coders",
+    "src/Interfaces/Alphabets",
+    "src/Interfaces/Bases",
+    "src/Interfaces/Coders",
+    "src/Misc",
+    "src/Utilities"
+  ]
+}
